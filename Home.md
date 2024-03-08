@@ -28,9 +28,3 @@ sinT project is licensed under **GPLv3**
     - Reverb.
  - Dual-channel output waveform visualizer.
  - Ability to save and load user and factory presets.
-
-## How to install?
-
-### Troubleshooting
-
-## How can I contribute to sinT project?
