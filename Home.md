@@ -1,4 +1,7 @@
+## What is sinT?
 sinT is a digital, polyphonic, multi-platform synthesizer. Compatible with GNU/Linux, Windows and Mac, it can be run as an independent program (standard standalone and kiosk mode) and in VST3 plugin format on x64 and ARM systems.
+
+sinT project is licensed under **GPLv3**
 
 ## Technical specifications
  - 16-voice polyphony (expandable via source code according to host system characteristics).
@@ -26,3 +29,8 @@ sinT is a digital, polyphonic, multi-platform synthesizer. Compatible with GNU/L
  - Dual-channel output waveform visualizer.
  - Ability to save and load user and factory presets.
 
+## How to install?
+
+### Troubleshooting
+
+## How can I contribute to sinT project?
