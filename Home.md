@@ -1,3 +1,7 @@
+<p align="center">
+   <img src="http://github.com/AlbertoNR98/sinT/Source/GUI/Assets/sinT_logo.png" width="300" height="300">
+</p>
+
 ## What is sinT?
 sinT is a digital, polyphonic, multi-platform synthesizer. Compatible with GNU/Linux, Windows and Mac, it can be run as an independent program (standard standalone and kiosk mode) and in VST3 plugin format on x64 and ARM systems.
 
