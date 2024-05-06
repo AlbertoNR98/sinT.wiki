@@ -1,0 +1,1 @@
+![sinT](github.com/AlbertoNR98/sinT/Source/GUI/Assets/sinT_logo.png)
