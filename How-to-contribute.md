@@ -25,6 +25,8 @@ If you are not familiar with JUCE, you can access a multitude of [tutorials](htt
 
 The latest version of sinT (**1.1**) uses code from the JUCE framework (**version 7.0.5**).
 
+**IMPORTANT:** If you are using a Debian-based system for development, make sure you have the [necessary dependencies](https://github.com/juce-framework/JUCE/blob/master/docs/Linux%20Dependencies.md) installed to build JUCE projects.
+
 ### 2.2. An IDE
 It is recommended to use an IDE to facilitate the development and compilation of your code. The graphical tool **Projucer**, included in the JUCE download, allows you to create and manage projects (exporters) for today's most popular IDEs. Therefore, it is recommended to check which IDEs are compatible with Projucer and select the one that best suits your needs.
 
