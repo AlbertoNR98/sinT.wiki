@@ -5,7 +5,7 @@ In [Discussions](https://github.com/AlbertoNR98/sinT/discussions) tab, you can:
 * Share ideas to improve the project.
 * Engage with other community members.
 
-If, in addition to this, you think you can improve the code of any of the software modules that make up sinT or create a new one, you must follow the following steps:
+If, in addition to this, you think you can improve the code of any of the software modules that make up sinT or create a new one, you **must** follow the following steps:
 
 
 ## 1. Know the philosophy of sinT
