@@ -5,7 +5,7 @@ sinT provides installers/packages for:
 * Linux (Debian-based) distros (x64)
 * Raspberry Pi OS (ARM)
 
-If your system is not listed above but supports **JUCE 7.0.5** (the framework on which sinT is based), you can package your own build of sinT.
+If your system is not listed above but supports **JUCE 7** (the framework on which sinT is based), you can package your own build of sinT.
 
 ## Installation media provided by sinT
 ### Windows
