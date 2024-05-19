@@ -23,7 +23,7 @@ Among its main characteristics, which made it the basis on which sinT was develo
 
 If you are not familiar with JUCE, you can access a multitude of [tutorials](https://juce.com/learn/tutorials/) and resources available both on its website and elsewhere on the internet.
 
-The latest version of sinT (**1.1**) uses code from the JUCE framework (**version 7.0.5**).
+The latest version of sinT (**1.1**) uses code from the JUCE framework (**version 7**).
 
 **IMPORTANT:** If you are using a Debian-based system for development, make sure you have the [necessary dependencies](https://github.com/juce-framework/JUCE/blob/master/docs/Linux%20Dependencies.md) installed to build JUCE projects.
 
