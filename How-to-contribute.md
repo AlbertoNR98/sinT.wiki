@@ -13,7 +13,7 @@ Before contributing to the project in code form, you should be clear about certa
 * The main objective of sinT is compatibility with the largest number of devices possible, regardless of their power or characteristics. sinT should work in the same way on a desktop processor as it does on a mobile or "embedded" system such as a [Raspberry Pi](https://www.raspberrypi.com).
 * The sinT graphical interface must respect this principle of compatibility, so small-inch and touch screens must be taken into account when developing its elements.
 * The sinT software architecture is clearly differentiated into the signal processing section and the graphic section. Contributions must follow this scheme, the details of which can be seen in other contributions or commits of the project.
-* sinT follows a strongly modular structure, so that each user who compiles their own version of sinT can only include the instances of the modules that they consider appropriate for their needs.
+* sinT follows a strongly modular structure, so that each user who compiles their own version of sinT can only include the instances of the modules that they consider appropriate for their needs. New contributions must conform to this design pattern.
 
 
 ## 2. Download the development tools
